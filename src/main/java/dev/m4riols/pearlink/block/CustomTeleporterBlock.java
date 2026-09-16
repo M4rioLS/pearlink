@@ -121,10 +121,8 @@ public class CustomTeleporterBlock extends Block implements EntityBlock {
     }
 
     @Override
-    public void playerDestroy(Level world, Player player, BlockPos pos, BlockState state, @Nullable BlockEntity blockEntity, ItemStack tool) {
-        if (!world.isClientSide()) {
-            CustomTeleporterBlock.removeTeleportBlockPos(world.getServer(), pos);
-        }
+    public void playerDestroy(ServerLevel world, ServerPlayer player, BlockPos pos, BlockState state, @Nullable BlockEntity blockEntity, ItemStack tool) {
+        CustomTeleporterBlock.removeTeleportBlockPos(world.getServer(), pos);
         super.playerDestroy(world, player, pos, state, blockEntity, tool);
     }
 
