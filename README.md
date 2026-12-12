@@ -1,6 +1,6 @@
 # Pearlink
 
-**A Fabric mod for Minecraft 1.21.11 that turns any item in your inventory into a teleport destination.**
+**A Fabric mod for Minecraft 26.4 that turns any item in your inventory into a teleport destination.**
 
 Tired of building nether highways, digging rail tunnels, or memorizing coordinates just to get across your base? Pearlink replaces all of it with a single block and a dead-simple idea: **two Pearlink Blocks holding the same item become linked.** Step on one, arrive at the other.
 
