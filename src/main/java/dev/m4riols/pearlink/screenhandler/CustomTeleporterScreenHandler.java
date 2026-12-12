@@ -45,14 +45,14 @@ public class CustomTeleporterScreenHandler extends AbstractContainerMenu {
     private void addPlayerHotbar(Inventory playerInventory){
         for(int column = 0; column < 9; column++){
 
-            addSlot(new Slot(playerInventory, column, 8 + (18*column), 142));
+            addSlot(new Slot(playerInventory, column, 8 + (18*column), 142, Slot.Section.HOTBAR));
         }
     }
 
     private void addPlayerInventory(Inventory playerInventory){
         for(int row=0;row < 3; row++){
             for(int column = 0; column < 9; column ++){
-                addSlot(new Slot(playerInventory, 9 + column + row * 9, 8 + (18*column), 84 + row * 18));
+                addSlot(new Slot(playerInventory, 9 + column + row * 9, 8 + (18*column), 84 + row * 18, Slot.Section.INVENTORY));
             }
         }
     }

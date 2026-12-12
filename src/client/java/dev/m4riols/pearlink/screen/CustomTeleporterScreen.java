@@ -4,7 +4,7 @@ import dev.m4riols.pearlink.Pearlink;
 import dev.m4riols.pearlink.screenhandler.CustomTeleporterScreenHandler;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
-import net.minecraft.client.renderer.RenderPipelines;
+import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.entity.player.Inventory;
@@ -22,9 +22,9 @@ public class CustomTeleporterScreen extends AbstractContainerScreen<CustomTelepo
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor extractor, int mouseX, int mouseY, float partialTick) {
-        super.extractBackground(extractor, mouseX, mouseY, partialTick);
+    public void extractBackground(GuiGraphicsExtractor extractor) {
+        super.extractBackground(extractor);
         // Texture must be 256x256; adjust u/v offsets if the shown region is not at (0,0).
-        extractor.blit(RenderPipelines.GUI_TEXTURED, TEXTURE, this.leftPos, this.topPos, 0.0F, 0.0F, this.imageWidth, this.imageHeight, 256, 256);
+        extractor.blit(GuiPipeline.TEXTURED, TEXTURE, this.leftPos, this.topPos, 0.0F, 0.0F, this.imageWidth, this.imageHeight, 256, 256);
     }
 }
