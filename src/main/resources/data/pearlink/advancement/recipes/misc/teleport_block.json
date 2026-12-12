@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "pearlink:teleport_block"
+        "recipes": "pearlink:teleport_block"
       },
       "trigger": "minecraft:recipe_unlocked"
     },
