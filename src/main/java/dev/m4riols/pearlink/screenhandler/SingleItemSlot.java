@@ -7,7 +7,7 @@ import net.minecraft.world.item.ItemStack;
 public class SingleItemSlot extends Slot {
 
     public SingleItemSlot(Container inventory, int index, int x, int y) {
-        super(inventory, index, x, y);
+        super(inventory, index, x, y, Section.CONTAINER);
     }
 
     @Override
